@@ -11,11 +11,12 @@ from functools import wraps
 from werkzeug.security import generate_password_hash, check_password_hash
 from forms import LoginForm,RegisterForm,CommentForm
 from forms import CreatePostForm
+import os
 
 
 
 app = Flask(__name__)
-app.config['SECRET_KEY'] = '8BYkEfBA6O6donzWlSihBXox7C0sKR6b'
+app.config['SECRET_KEY'] = os.environ.get('FLASK_KEY', "dev-secret-key")
 ckeditor = CKEditor(app)
 Bootstrap5(app)
 
@@ -54,7 +55,7 @@ def load_user(user_id):
 # CREATE DATABASE
 class Base(DeclarativeBase):
     pass
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///posts.db'
+app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get("DB_URI", "sqlite:///posts.db")
 db = SQLAlchemy(model_class=Base)
 db.init_app(app)
 
@@ -249,5 +250,5 @@ def contact():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5002)
+    app.run(debug=False)
 
