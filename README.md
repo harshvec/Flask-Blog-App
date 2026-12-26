@@ -33,13 +33,13 @@ https://harsh-flask-blog.onrender.com
 1. Clone the repository
 
 ```
-git clone https://github.com/harshvec/day-69-starting-files-blog-with-users.git
+gitclonehttps://github.com/harshvec/Flask-Blog-App.git
 ```
 
 2. Navigate into the project
 
 ```
-cd day-69-starting-files-blog-with-users
+cd Flask-Blog-App
 ```
 
 3. Install dependencies
