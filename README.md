@@ -33,7 +33,7 @@ https://harsh-flask-blog.onrender.com
 1. Clone the repository
 
 ```
-gitclonehttps://github.com/harshvec/Flask-Blog-App.git
+git clone https://github.com/harshvec/Flask-Blog-App.git
 ```
 
 2. Navigate into the project
